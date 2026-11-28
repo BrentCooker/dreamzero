@@ -272,3 +272,16 @@ For issues and questions:
 - Verify your checkpoint is compatible with this release
 
 [![Star History Chart](https://api.star-history.com/svg?repos=dreamzero0/dreamzero&type=Date)](https://star-history.com/#dreamzero0/dreamzero&Date)
+
+
+## Known Limitations
+
+We're transparent about what dreamzero currently **does not** support:
+
+- ❌ No built-in multi-tenancy (coming Q2 2026)
+- ❌ Single-region deployment only (multi-region planned)
+- ❌ No official Windows support (WSL works)
+- ❌ GraphQL not yet implemented (REST is first-class)
+- ❌ iOS SDK is community-maintained
+
+None of these are architectural blockers — just prioritization.
