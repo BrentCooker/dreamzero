@@ -285,3 +285,10 @@ We're transparent about what dreamzero currently **does not** support:
 - ❌ iOS SDK is community-maintained
 
 None of these are architectural blockers — just prioritization.
+
+
+## 🧰 Script Collection
+Each script is independent. No unified guarantee.
+Read source code before running.
+## 📄 License
+MIT
